@@ -3,6 +3,7 @@ package main
 import (
 	"fmt"
 
+	"github.com/eduardosm123/go-api-rest.git/database"
 	"github.com/eduardosm123/go-api-rest.git/models"
 	"github.com/eduardosm123/go-api-rest.git/routes"
 )
@@ -13,6 +14,7 @@ func main() {
 		{Id: 2, Nome: "Nome 2", Historia: "historia 2"},
 	}
 
+	database.ConectaComBancoDeDados()
 	fmt.Println("Servidor iniciado")
 	routes.HandleRequest()
 }
